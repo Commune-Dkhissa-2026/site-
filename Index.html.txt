@@ -1,0 +1,82 @@
+<!DOCTYPE html>  <html dir="rtl">  
+<head>  
+<meta charset="UTF-8">  
+<title>Çáåíßá ÇáÊäÙíãí - ÌãÇÚÉ ÇáÏÎíÓÉ</title>  <style>  
+body {  
+  font-family: Arial;  
+  background: #f2f2f2;  
+  margin: 0;  
+  padding: 15px;  
+}  
+  
+.container {  
+  background: white;  
+  padding: 20px;  
+  border-radius: 10px;  
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);  
+}  
+  
+h1 {  
+  color: #cc0000;  
+  text-align: center;  
+}  
+  
+h2 {  
+  color: #008000;  
+  text-align: center;  
+}  
+  
+.box {  
+  padding: 10px;  
+  margin: 10px;  
+  text-align: center;  
+  font-weight: bold;  
+  border-radius: 8px;  
+  color: white;  
+}  
+  
+.blue { background:#2e86de; }  
+.red { background:#e74c3c; }  
+.brown { background:#8b4513; }  
+.green { background:#27ae60; }  
+.purple { background:#5b6cdb; }  
+  
+img {  
+  max-width: 100%;  
+  border-radius: 10px;  
+}  
+  
+.contact {  
+  text-align: center;  
+  font-size: 16px;  
+  margin-top: 20px;  
+}  
+  
+.map {  
+  margin-top: 20px;  
+  border-radius: 10px;  
+  overflow: hidden;  
+}  
+</style>  </head>  <body>  <div class="container">    <!-- ÇáÕæÑÉ -->    <div style="text-align:center;">  
+    <img src="dkhissa.jpg" alt=" ãÑÍÈÇ Èßã İí ÌãÇÚÉ ÇáÏÎíÓÉ">  
+  </div>    <h1>Çáåíßá ÇáÊäÙíãí áãÕÇáÍ ÌãÇÚÉ ÇáÏÎíÓÉ</h1>  
+  <h2>ÚãÇáÉ ãßäÇÓ - ÌãÇÚÉ ÇáÏÎíÓÉ</h2>    <div class="box blue">ÑÆíÓ ãÌáÓ ÇáÌãÇÚÉ</div>    <div class="box red">ãßÊÈ ÇáÇÓÊŞÈÇá æÇáÅÑÔÇÏÇÊ æÇáÊæÇÕá æÇáÚáÇŞÇÊ ÇáÚÇãÉ</div>  
+  <div class="box red">ãÏíÑíÉ ÇáãÕÇáÍ</div>  
+  <div class="box red">ãßÊÈ ÇáÊÏŞíŞ ÇáÏÇÎáí</div>    <div class="box brown">ãßÊÈ ÇáÖÈØ</div>  
+  <div class="box brown">ãßÊÈ ÇáÃÑÔíİ æÇáÊÕÑİ İí ÇáæËÇÆŞ</div>    <div class="box green">ŞÓã ÇáÔÄæä ÇáÅÏÇÑíÉ æÇáãÇáíÉ æÇáÈÔÑíÉ æÇáŞÇäæäíÉ</div>    <div class="box purple">ãÕáÍÉ ÇáãæÇÑÏ ÇáãÇáíÉ</div>  
+  <div class="box purple">ãÕáÍÉ ÇáÇÏÇÁÇÊ æÇáãÍÇÓÈÉ æÇáãíÒÇäíÉ æÇáãæÇÑÏ ÇáÈÔÑíÉ</div>  
+  <div class="box purple">ãÕáÍÉ ÇáÔÄæä ÇáŞÇäæäíÉ æÔÄæä ÇáãÌáÓ æÇáÍÇáÉ ÇáãÏäíÉ æÇáÅÔåÇÏ Úáì ÕÍÉ ÇáÅãÖÇÁÇÊ</div>    <div class="box green">ŞÓã ÇáÊÚãíÑ æÇáÈíÆÉ æÇáÕİŞÇÊ æÇáããÊáßÇÊ æÇáÔÄæä ÇáÇÌÊãÇÚíÉ æÇáÇŞÊÕÇÏíÉ æÍİÙ ÇáÕÍÉ</div>    <div class="box purple">ãÕáÍÉ ÇáÏÑÇÓÇÊ ÇáÊŞäíÉ æÇáÕİŞÇÊ æÇáÃÔÛÇá æÇáÕíÇäÉ æÊÏÈíÑ ÇáãÓÊæÏÚ æÍÙíÑÉ ÇáÓíÇÑÇÊ æÇáããÊáßÇÊ</div>  
+  <div class="box purple">ÇáãÕáÍÉ ÇáÈíØÑíÉ æÍİÙ ÇáÕÍÉ æÇáÔÄæä ÇáÇŞÊÕÇÏíÉ æÇáÇÌÊãÇÚíÉ æÇáËŞÇİíÉ æÇáÑíÇÖíÉ</div>  
+  <div class="box purple">ãÕáÍÉ ÇáÊÚãíÑ æÊÏÈíÑ ÇáãÌÇá æÇáÊÎØíØ æÇáÈíÆÉ</div>    <hr>    <!-- ãÚáæãÇÊ ÇáÊæÇÕá -->    <div class="contact">  
+    ?? ÇáÚäæÇä: Siège Commune Dkhissa km8 Boustane BP 9009¡ æíÓáÇä¡ ãßäÇÓ¡ ÇáãÛÑÈ <br>  
+    ?? ÇáåÇÊİ: 0535548579 <br>  
+    ?? ÇáÈÑíÏ ÇáÅáßÊÑæäí: communedkhissa.meknes@gmail.com  
+  </div>    <!-- ÇáÎÑíØÉ -->    <div class="map">  
+    <iframe   
+      src="https://www.google.com/maps?q=Siège+Commune+Dkhissa+km8+Boustane+BP+9009+Ouislane+Meknes+Maroc&output=embed"  
+      width="100%"   
+      height="350"   
+      style="border:0;">  
+    </iframe>  
+  </div>  </div>  </body>  
+</html>
